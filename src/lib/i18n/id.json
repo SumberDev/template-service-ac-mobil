@@ -1,0 +1,943 @@
+{
+	"meta": {
+		"description": "Kawung Jaya, bengkel service AC mobil di Bandung: tarif tertulis, nota rinci, garansi bernomor."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Tampilkan atau sembunyikan menu samping",
+		"closeMenu": "Tutup menu",
+		"openMenu": "Buka menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus"
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"min": "Minimal {min}.",
+		"email": "Format email belum benar.",
+		"minPassword": "Kata sandi minimal {min} karakter.",
+		"name": "Isi nama minimal 3 huruf.",
+		"phone": "Nomor HP harus diawali 08 dan 10 sampai 13 digit.",
+		"plate": "Nomor polisi belum benar, contoh D 1234 ABC.",
+		"car": "Isi jenis mobil."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"navbar": {
+		"logout": "Keluar"
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang kamu cari tidak ada atau sudah dipindahkan.",
+		"home": "Kembali ke website"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data yang dihapus tidak bisa dikembalikan."
+	},
+	"common": {
+		"none": "Belum ada"
+	},
+	"auth": {
+		"serial": "No. seri",
+		"stamp": "STAF",
+		"back": "Kembali ke website",
+		"demoNote": "Halaman demo: tidak ada data yang dikirim atau disimpan.",
+		"kind": {
+			"login": "Kartu kontrol staf",
+			"register": "Formulir kartu staf baru",
+			"forgot": "Slip pemulihan akses"
+		},
+		"login": {
+			"title": "Masuk panel admin",
+			"hint": "Untuk pemilik dan staf Kawung Jaya",
+			"submit": "Masuk",
+			"remember": "Ingat di perangkat ini",
+			"forgot": "Lupa kata sandi?",
+			"noAccount": "Belum punya kartu staf?",
+			"register": "Daftar",
+			"success": "Selamat datang kembali (demo)."
+		},
+		"register": {
+			"title": "Daftar staf baru",
+			"hint": "Isi data untuk kartu staf",
+			"submit": "Buat kartu staf",
+			"hasAccount": "Sudah punya kartu?",
+			"login": "Masuk",
+			"success": "Pendaftaran tercatat (demo)."
+		},
+		"forgot": {
+			"title": "Pulihkan akses",
+			"hint": "Tautan reset dikirim ke email staf",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"success": "Tautan reset dikirim (demo)."
+		}
+	},
+	"dnav": {
+		"modules": "Modul",
+		"site": "Lihat website",
+		"status": "Hari ini: 3 mobil selesai, 11 masih di bay",
+		"role": "Pemilik",
+		"beranda": "Beranda",
+		"kendaraan": "Kendaraan",
+		"workOrder": "Work order",
+		"stok": "Stok komponen",
+		"nota": "Nota",
+		"garansi": "Garansi",
+		"dSen": "Sen",
+		"dSel": "Sel",
+		"dRab": "Rab",
+		"dKam": "Kam",
+		"dJum": "Jum",
+		"dSab": "Sab",
+		"dMin": "Min",
+		"sub": {
+			"papan": "Papan antrean",
+			"tren": "Tren mingguan",
+			"jam": "Jam sibuk",
+			"semua": "Semua",
+			"r134a": "Freon R134a",
+			"r1234yf": "Freon R1234yf",
+			"masuk": "Masuk",
+			"dikerjakan": "Dikerjakan",
+			"menunggu": "Menunggu part",
+			"selesai": "Selesai",
+			"habis": "Habis",
+			"kadaluarsa": "Kedaluwarsa",
+			"menipis": "Menipis",
+			"aman": "Aman",
+			"lunas": "Lunas",
+			"dp": "DP",
+			"belum": "Belum bayar",
+			"aktif": "Aktif",
+			"segera": "Segera berakhir",
+			"klaim": "Ada klaim"
+		}
+	},
+	"freon": {
+		"r134a": "R134a",
+		"r1234yf": "R1234yf"
+	},
+	"part": {
+		"kompresor": "Kompresor",
+		"kondensor": "Kondensor",
+		"evaporator": "Evaporator",
+		"extra-valve": "Extra valve",
+		"clutch": "Magnetic clutch",
+		"oli": "Oli PAG",
+		"dryer": "Dryer",
+		"filter": "Filter kabin"
+	},
+	"st": {
+		"wo": {
+			"masuk": "Masuk",
+			"dikerjakan": "Dikerjakan",
+			"menunggu": "Menunggu part",
+			"selesai": "Selesai"
+		},
+		"stok": {
+			"habis": "Habis",
+			"menipis": "Menipis",
+			"aman": "Aman"
+		},
+		"nota": {
+			"lunas": "Lunas",
+			"dp": "DP",
+			"belum": "Belum bayar"
+		},
+		"garansi": {
+			"aktif": "Aktif",
+			"segera": "Segera berakhir",
+			"habis": "Kedaluwarsa",
+			"klaim": "Ada klaim"
+		}
+	},
+	"kendaraan": {
+		"title": "Data kendaraan",
+		"add": "Tambah kendaraan",
+		"formNew": "Kendaraan baru",
+		"formEdit": "Ubah kendaraan",
+		"col": {
+			"plate": "No. polisi",
+			"owner": "Pemilik",
+			"phone": "No. HP",
+			"type": "Tipe mobil",
+			"year": "Tahun",
+			"freon": "Freon",
+			"comp": "Kompresor",
+			"evap": "Evaporator",
+			"last": "Servis terakhir"
+		},
+		"comp": {
+			"orig": "Asli",
+			"replaced": "Pernah diganti"
+		},
+		"evap": {
+			"orig": "Asli",
+			"washed": "Pernah dicuci",
+			"replaced": "Pernah diganti"
+		},
+		"strip": {
+			"total": "Kendaraan terdaftar",
+			"newPerMonth": "Kendaraan baru per bulan",
+			"freon": "Jenis freon",
+			"comp": "Kompresor diganti",
+			"compNote": "dari seluruh kendaraan"
+		}
+	},
+	"wo": {
+		"title": "Work order AC",
+		"add": "Work order baru",
+		"formNew": "Work order baru",
+		"formEdit": "Ubah work order",
+		"col": {
+			"id": "No. WO",
+			"plate": "No. polisi",
+			"car": "Tipe mobil",
+			"complaint": "Keluhan",
+			"pressure": "Low / high (psi)",
+			"action": "Tindakan",
+			"gram": "Freon",
+			"tech": "Teknisi",
+			"bay": "Bay",
+			"status": "Status"
+		},
+		"form": {
+			"low": "Tekanan low (psi)",
+			"high": "Tekanan high (psi)"
+		},
+		"complaint": {
+			"dingin": "AC kurang dingin",
+			"macet": "Hangat saat macet",
+			"berisik": "Berisik",
+			"bau": "Bau apek",
+			"bocor": "Freon bocor"
+		},
+		"action": {
+			"cek": "Cek tekanan",
+			"isi": "Vakum dan isi freon",
+			"flushing": "Flushing",
+			"dryer": "Ganti dryer",
+			"evaporator": "Cuci evaporator",
+			"kompresor": "Ganti kompresor",
+			"kopling": "Ganti kopling",
+			"kebocoran": "Tambal kebocoran"
+		},
+		"strip": {
+			"status": "Status hari ini",
+			"complaint": "Keluhan terbanyak",
+			"top": "Terbanyak: {c}",
+			"freon": "Freon terpakai"
+		}
+	},
+	"stok": {
+		"title": "Stok komponen AC",
+		"add": "Tambah komponen",
+		"formNew": "Komponen baru",
+		"formEdit": "Ubah komponen",
+		"col": {
+			"id": "Kode",
+			"cat": "Komponen",
+			"fit": "Cocok untuk",
+			"rack": "Rak",
+			"stock": "Stok",
+			"min": "Minimum",
+			"price": "Harga",
+			"level": "Level"
+		},
+		"strip": {
+			"level": "Level stok",
+			"alert": "perlu dicek",
+			"cat": "Stok per komponen",
+			"units": "{n} unit",
+			"value": "Nilai persediaan",
+			"healthy": "Stok aman"
+		}
+	},
+	"nota": {
+		"title": "Nota dan pembayaran",
+		"add": "Nota baru",
+		"formNew": "Nota baru",
+		"formEdit": "Ubah nota",
+		"col": {
+			"id": "No. nota",
+			"customer": "Pelanggan",
+			"plate": "No. polisi",
+			"jasa": "Jasa",
+			"part": "Part",
+			"discount": "Diskon",
+			"method": "Bayar",
+			"total": "Total",
+			"status": "Status"
+		},
+		"method": {
+			"tunai": "Tunai",
+			"transfer": "Transfer",
+			"qris": "QRIS"
+		},
+		"strip": {
+			"revenue": "Nilai nota",
+			"method": "Metode bayar",
+			"due": "Belum terbayar",
+			"paidShare": "Nota lunas"
+		}
+	},
+	"garansi": {
+		"title": "Garansi pekerjaan",
+		"add": "Kartu garansi baru",
+		"formNew": "Kartu garansi baru",
+		"formEdit": "Ubah kartu garansi",
+		"col": {
+			"id": "No. kartu",
+			"nota": "No. nota",
+			"plate": "No. polisi",
+			"customer": "Pelanggan",
+			"type": "Jenis",
+			"end": "Berlaku sampai",
+			"check": "Hasil cek klaim",
+			"status": "Status"
+		},
+		"type": {
+			"kompresor": "Kompresor (6 bulan)",
+			"kebocoran": "Kebocoran (30 hari)"
+		},
+		"check": {
+			"none": "Belum ada klaim",
+			"cocok": "Cocok, ditanggung",
+			"bukan": "Bukan akibat pekerjaan",
+			"perlu": "Perlu cek ulang"
+		},
+		"strip": {
+			"status": "Status kartu",
+			"soon": "Segera berakhir",
+			"cards": "kartu",
+			"days": "{n} hari",
+			"claim": "Klaim ulang",
+			"claimNote": "dari seluruh kartu"
+		}
+	},
+	"berandaPage": {
+		"title": "Papan antrean",
+		"inbound": "Masuk per jam",
+		"vsLast": "vs kemarin",
+		"wait": "Waktu tunggu",
+		"min": "mnt",
+		"target": "Selesai vs target",
+		"today": "hari ini",
+		"targetNote": "{n} lagi ke target",
+		"value": "Nilai transaksi",
+		"board": "Papan antrean bay",
+		"emptyCol": "Kosong",
+		"moved": "Dipindahkan ke {s}.",
+		"revenue": "Pendapatan per hari",
+		"labour": "Jasa",
+		"parts": "Part",
+		"mix": "Jenis pekerjaan",
+		"jobs": "pekerjaan",
+		"busy": "Jam sibuk",
+		"cars": "mobil",
+		"techs": "Mobil per teknisi",
+		"funnel": "Booking sampai bayar",
+		"fBook": "Booking",
+		"fCame": "Datang",
+		"fWork": "Dikerjakan",
+		"fPaid": "Dibayar",
+		"week": "Minggu ini vs lalu",
+		"thisWeek": "Minggu ini",
+		"lastWeek": "Minggu lalu",
+		"low": "Tekanan low",
+		"high": "Tekanan high",
+		"elapsed": "Sudah di bay",
+		"moveTo": "Pindahkan ke"
+	},
+	"brand": {
+		"name": "Kawung Jaya",
+		"tag": "Service AC mobil"
+	},
+	"nav": {
+		"tur": "Tur",
+		"paket": "Paket",
+		"tarif": "Tarif",
+		"teknisi": "Teknisi",
+		"lokasi": "Lokasi",
+		"tanya": "Tanya jawab",
+		"staff": "Masuk staf",
+		"book": "Booking jadwal",
+		"bookShort": "Booking"
+	},
+	"landing": {
+		"meta": {
+			"title": "Kawung Jaya: Service AC Mobil di Bandung, Booking dan Tarif Jelas",
+			"desc": "Bengkel service AC mobil di Jl. Soekarno-Hatta, Bandung. Isi freon, flushing, ganti kompresor, dan cuci evaporator dengan tarif tertulis dan nota rinci. Buka Senin sampai Sabtu."
+		},
+		"hero": {
+			"label": "Bengkel AC mobil · Soekarno-Hatta, Bandung · sejak 2009",
+			"title": "Kawung Jaya: service AC mobil di Bandung, dikerjakan di bay yang boleh kamu tonton.",
+			"lead": "AC hangat saat macet, berisik, atau bau apek? Tekanan low dan high dibaca di depanmu, freon ditimbang dalam gram, dan nota dirinci per komponen.",
+			"book": "Booking jadwal",
+			"tarif": "Lihat tarif",
+			"note": "Cek AC dari Rp 75.000 · Senin sampai Sabtu 08.00-17.00",
+			"more": "Lihat di tur"
+		},
+		"diorama": {
+			"dimW": "12.000 mm",
+			"dimD": "8.000 mm",
+			"title": "Denah bengkel · lembar 1/1",
+			"hint": "Arahkan kursor ke huruf A sampai F",
+			"alt": "Diorama isometrik bengkel Kawung Jaya dengan enam stasiun kerja"
+		},
+		"station": {
+			"tunggu": {
+				"name": "Ruang tunggu",
+				"desc": "Sofa menghadap bay lewat sekat kaca, jadi kamu bisa melihat sendiri jarum manifold bergerak.",
+				"long": "Sekat kaca memisahkan ruang tunggu dari bay. Duduk, minum teh hangat, dan lihat sendiri jarum low dan high bergerak. Colokan dan Wi-Fi tersedia, anak boleh ikut menunggu.",
+				"alt": "Ilustrasi ruang tunggu: sofa, meja kecil, dan jendela kaca yang menghadap bay",
+				"items": [
+					{
+						"n": "Teh hangat dan air mineral",
+						"p": "Gratis"
+					},
+					{
+						"n": "Wi-Fi dan colokan",
+						"p": "Gratis"
+					},
+					{
+						"n": "Antar jemput radius 5 km",
+						"p": "Rp 25.000"
+					}
+				]
+			},
+			"bay": {
+				"name": "Bay periksa",
+				"desc": "Satu mobil per bay. Kap dibuka, tekanan dicatat, kebocoran dicari dengan UV.",
+				"long": "Empat bay, satu mobil di tiap bay. Kap dibuka, kipas kondensor dicek, tekanan low dan high dicatat di lembar kerja, lalu kebocoran dicari dengan cairan UV dan sniffer sebelum ada part yang disentuh.",
+				"alt": "Ilustrasi mobil berkap terbuka dengan rak manifold dan dua selang tekanan",
+				"items": [
+					{
+						"n": "Cek tekanan dan suhu hembusan",
+						"p": "Rp 75.000"
+					},
+					{
+						"n": "Cari kebocoran dengan UV",
+						"p": "Rp 150.000"
+					},
+					{
+						"n": "Jasa pasang kompresor",
+						"p": "Rp 350.000"
+					}
+				]
+			},
+			"kabin": {
+				"name": "Kabin dan ventilasi",
+				"desc": "Suhu hembusan diukur di tiga lubang, filter kabin ditunjukkan sebelum diganti.",
+				"long": "Termometer dimasukkan ke tiga lubang ventilasi untuk membandingkan suhu kiri, tengah, dan kanan. Filter kabin ditunjukkan dulu, bau apek ditangani dengan cuci evaporator, dan dashboard dibongkar hanya kalau memang perlu.",
+				"alt": "Dua lubang ventilasi AC di dashboard mobil dengan tuas pengatur di tengah",
+				"items": [
+					{
+						"n": "Jasa ganti filter kabin",
+						"p": "Rp 35.000"
+					},
+					{
+						"n": "Cuci evaporator tanpa bongkar",
+						"p": "Rp 185.000"
+					},
+					{
+						"n": "Cuci evaporator bongkar dashboard",
+						"p": "Rp 750.000"
+					}
+				]
+			},
+			"freon": {
+				"name": "Stasiun freon dan vakum",
+				"desc": "Freon ditimbang dalam gram, sistem divakum 30 menit sebelum diisi.",
+				"long": "Freon R134a dan R1234yf ditimbang di timbangan digital, bukan ditebak dari jarum. Sistem divakum 30 menit supaya uap air keluar, dan kalau oli kotor kami bilas lewat flushing sebelum dryer baru dipasang.",
+				"alt": "Teknisi bermasker memegang manifold gauge merah dengan selang kuning di dekat unit luar",
+				"items": [
+					{
+						"n": "Vakum dan isi R134a hingga 500 gram",
+						"p": "Rp 225.000"
+					},
+					{
+						"n": "Isi R1234yf per 100 gram",
+						"p": "Rp 145.000"
+					},
+					{
+						"n": "Flushing dan ganti dryer (jasa)",
+						"p": "Rp 275.000"
+					}
+				]
+			},
+			"rak": {
+				"name": "Rak komponen",
+				"desc": "Kompresor, kondensor, evaporator, extra valve, dan magnetic clutch siap untuk tipe umum.",
+				"long": "Rak ini berisi kompresor, kondensor, evaporator, extra valve, magnetic clutch, dan oli PAG untuk tipe mobil yang paling sering masuk. Part dipasang di depanmu dan part lama boleh kamu bawa pulang.",
+				"alt": "Ilustrasi rak komponen berisi kompresor, kondensor, dryer, dan tabung freon",
+				"items": [
+					{
+						"n": "Magnetic clutch (part)",
+						"p": "Rp 650.000"
+					},
+					{
+						"n": "Oli kompresor PAG per 100 ml",
+						"p": "Rp 45.000"
+					},
+					{
+						"n": "Extra valve (part)",
+						"p": "Rp 120.000"
+					}
+				]
+			},
+			"kasir": {
+				"name": "Kasir dan garansi",
+				"desc": "Nota merinci jasa dan part satu per satu, dan tiap pekerjaan besar punya kartu garansi.",
+				"long": "Nota mencantumkan jasa dan part satu per satu beserta berat freon yang masuk. Pekerjaan kompresor dan kebocoran mendapat kartu garansi bernomor. Bayar tunai, transfer, atau QRIS, dan DP diterima untuk part pesanan.",
+				"alt": "Contoh nota servis dengan stempel lunas",
+				"items": [
+					{
+						"n": "Garansi kebocoran",
+						"p": "30 hari"
+					},
+					{
+						"n": "Garansi kompresor",
+						"p": "6 bulan"
+					},
+					{
+						"n": "Klaim ulang",
+						"p": "Gratis jasa"
+					}
+				]
+			}
+		},
+		"tur": {
+			"label": "Tur bengkel",
+			"title": "Enam stasiun, satu mobil, tidak ada yang disembunyikan",
+			"lead": "Ikuti huruf pada denah di atas. Tiap stasiun punya gambar dan daftar harganya sendiri, jadi kamu tahu ke mana uangmu pergi.",
+			"station": "Stasiun",
+			"gaugeL": "Low 28 psi",
+			"gaugeH": "High 210 psi",
+			"gaugeAlt": "Dua manometer: sisi low dan sisi high"
+		},
+		"nota": {
+			"serial": "No. KJ-26-0187 · D 1842 KAB",
+			"sum": "Rp 413.000",
+			"head": "Nota servis",
+			"cek": "Cek tekanan",
+			"vakum": "Vakum dan isi R134a 450 g",
+			"dryer": "Dryer baru (part)",
+			"oring": "O-ring pipa",
+			"total": "Total",
+			"warranty": "Garansi kebocoran 30 hari, sampai 22 Jan 2027",
+			"paid": "Lunas"
+		},
+		"block": {
+			"aria": "Keterangan lembar gambar",
+			"place": {
+				"k": "Lokasi",
+				"v": "Jl. Soekarno-Hatta No. 218, Bandung"
+			},
+			"open": {
+				"k": "Buka",
+				"v": "Senin sampai Sabtu 08.00-17.00"
+			},
+			"phone": {
+				"k": "Telepon",
+				"v": "0812-5550-0147"
+			},
+			"since": {
+				"k": "Berdiri",
+				"v": "Sejak 2009, empat bay"
+			},
+			"sheet": {
+				"k": "Lembar",
+				"v": "Denah 1:50, stasiun A sampai F"
+			}
+		},
+		"paket": {
+			"label": "Paket servis",
+			"title": "Pilih paket, putar sampai ketemu yang cocok",
+			"lead": "Tarik, geser, atau tekan panah. Harga sudah termasuk jasa. Part yang perlu diganti dikonfirmasi lebih dulu sebelum dipasang.",
+			"carousel": "Carousel paket",
+			"prev": "Paket sebelumnya",
+			"next": "Paket berikutnya",
+			"pos": "Paket {i} dari {n}",
+			"book": "Booking paket",
+			"alt": "Gambar untuk paket {n}",
+			"items": [
+				{
+					"n": "Cek dan tekanan",
+					"d": "Tekanan low dan high, suhu hembusan, dan kipas kondensor, tanpa bongkar.",
+					"p": "Rp 75.000",
+					"c": "30 menit"
+				},
+				{
+					"n": "Isi freon R134a",
+					"d": "Vakum 30 menit lalu isi sesuai gram yang tertera di label kap.",
+					"p": "Rp 225.000",
+					"c": "1 jam"
+				},
+				{
+					"n": "Servis besar AC",
+					"d": "Flushing, dryer baru, vakum, oli PAG, dan freon.",
+					"p": "Rp 650.000",
+					"c": "3-4 jam"
+				},
+				{
+					"n": "Cuci evaporator",
+					"d": "Untuk AC bau apek, disemprot tanpa membongkar dashboard.",
+					"p": "Rp 185.000",
+					"c": "1,5 jam"
+				},
+				{
+					"n": "Kopling dan kelistrikan",
+					"d": "Cek magnetic clutch, relay, dan sensor tekanan.",
+					"p": "Rp 120.000",
+					"c": "1 jam"
+				},
+				{
+					"n": "Ganti kompresor",
+					"d": "Kompresor baru, dryer, oli, vakum, dan freon sekaligus.",
+					"p": "Rp 2.350.000",
+					"c": "Setengah hari"
+				}
+			]
+		},
+		"tarif": {
+			"label": "Lembar tarif",
+			"title": "Harga tertulis, bukan \"tergantung\"",
+			"lead": "Jasa dan freon di bawah berlaku untuk semua tipe. Harga part berbeda per kelompok mobil dan kami konfirmasi sebelum dipasang.",
+			"jasaTitle": "Jasa",
+			"jasa": [
+				{
+					"n": "Cek tekanan dan suhu hembusan",
+					"p": "Rp 75.000"
+				},
+				{
+					"n": "Cari kebocoran dengan UV",
+					"p": "Rp 150.000"
+				},
+				{
+					"n": "Jasa ganti filter kabin",
+					"p": "Rp 35.000"
+				},
+				{
+					"n": "Cuci evaporator tanpa bongkar",
+					"p": "Rp 185.000"
+				},
+				{
+					"n": "Flushing sirkulasi",
+					"p": "Rp 175.000"
+				},
+				{
+					"n": "Jasa ganti dryer",
+					"p": "Rp 100.000"
+				},
+				{
+					"n": "Jasa pasang kondensor",
+					"p": "Rp 300.000"
+				},
+				{
+					"n": "Jasa pasang kompresor",
+					"p": "Rp 350.000"
+				}
+			],
+			"freonTitle": "Freon dan oli",
+			"freon": [
+				{
+					"n": "Vakum sistem 30 menit",
+					"p": "Rp 75.000"
+				},
+				{
+					"n": "Freon R134a per 100 gram",
+					"p": "Rp 30.000"
+				},
+				{
+					"n": "Freon R1234yf per 100 gram",
+					"p": "Rp 145.000"
+				},
+				{
+					"n": "Oli kompresor PAG per 100 ml",
+					"p": "Rp 45.000"
+				},
+				{
+					"n": "Cairan UV per pemakaian",
+					"p": "Rp 25.000"
+				}
+			],
+			"freonNote": "Berat freon yang masuk selalu dicetak di nota dan harus cocok dengan angka di label bawah kap.",
+			"partsTitle": "Harga komponen baru",
+			"partsNote": "Part saja, belum termasuk jasa pasang.",
+			"colPart": "Komponen",
+			"groups": [
+				{
+					"g": "Mobil kecil",
+					"ex": "Hatchback dan citycar"
+				},
+				{
+					"g": "MPV",
+					"ex": "7 penumpang"
+				},
+				{
+					"g": "SUV dan diesel",
+					"ex": "2.0 sampai 2.8 liter"
+				}
+			],
+			"parts": [
+				{
+					"n": "Kompresor",
+					"v": [
+						"Rp 2.350.000",
+						"Rp 2.650.000",
+						"Rp 3.450.000"
+					]
+				},
+				{
+					"n": "Kondensor",
+					"v": [
+						"Rp 780.000",
+						"Rp 920.000",
+						"Rp 1.350.000"
+					]
+				},
+				{
+					"n": "Evaporator",
+					"v": [
+						"Rp 850.000",
+						"Rp 1.050.000",
+						"Rp 1.600.000"
+					]
+				},
+				{
+					"n": "Magnetic clutch",
+					"v": [
+						"Rp 650.000",
+						"Rp 720.000",
+						"Rp 980.000"
+					]
+				},
+				{
+					"n": "Extra valve",
+					"v": [
+						"Rp 120.000",
+						"Rp 135.000",
+						"Rp 160.000"
+					]
+				},
+				{
+					"n": "Dryer",
+					"v": [
+						"Rp 95.000",
+						"Rp 110.000",
+						"Rp 140.000"
+					]
+				}
+			]
+		},
+		"crew": {
+			"label": "Teknisi",
+			"title": "Empat orang yang memegang manifold di bay",
+			"lead": "Tiap mobil punya satu penanggung jawab dari masuk sampai nota diserahkan, jadi kamu tahu siapa yang ditanya.",
+			"items": [
+				{
+					"code": "T-01",
+					"ini": "SU",
+					"name": "Pak Sunarto",
+					"role": "Kepala teknisi",
+					"note": "28 tahun di AC mobil. Biasanya dia yang memutuskan kompresor perlu diganti atau tidak."
+				},
+				{
+					"code": "T-02",
+					"ini": "YO",
+					"name": "Mas Yoga",
+					"role": "Kelistrikan dan kopling",
+					"note": "Pegang relay, sensor, dan magnetic clutch. Sering bilang \"belum tentu kompresor\", dan biasanya benar."
+				},
+				{
+					"code": "T-03",
+					"ini": "RA",
+					"name": "Teh Rani",
+					"role": "Kabin dan evaporator",
+					"note": "Mengurus bau apek dan filter kabin. Punya kamera kecil untuk menunjukkan evaporator mobilmu."
+				},
+				{
+					"code": "T-04",
+					"ini": "AS",
+					"name": "Kang Asep",
+					"role": "Freon dan vakum",
+					"note": "Penjaga timbangan freon. Angka di nota selalu sama dengan angka di timbangan."
+				}
+			]
+		},
+		"log": {
+			"label": "Buku log bay",
+			"title": "Keluhan masuk, tindakan dicatat, pelanggan menulis sendiri",
+			"lead": "Empat catatan dari buku log bay bulan lalu, lengkap dengan komentar yang ditulis pelanggan di nota.",
+			"colCar": "Mobil dan keluhan",
+			"colDone": "Yang dikerjakan",
+			"colSaid": "Kata pelanggan",
+			"items": [
+				{
+					"no": "Nota KJ-26-0187",
+					"car": "MPV 1.3 · 2016",
+					"complaint": "AC hangat saat macet, dingin saat jalan",
+					"action": "Kipas kondensor mati dan diganti. Freon dikoreksi dari 410 ke 450 gram.",
+					"quote": "Tiga bengkel bilang kompresor. Di sini ternyata kipas kondensor, dibuktikan di depan saya. Hemat lebih dari dua juta.",
+					"who": "Pak Rudi Hartono, Buah Batu"
+				},
+				{
+					"no": "Nota KJ-26-0203",
+					"car": "Hatchback 1.2 · 2019",
+					"complaint": "AC bau apek tiap dinyalakan",
+					"action": "Evaporator dicuci semprot dan filter kabin diganti. Bau hilang sebelum pekerjaan selesai.",
+					"quote": "Notanya rinci sampai harga filter. Saya baru tahu filter kabin bisa sekotor itu, mereka tunjukkan fotonya.",
+					"who": "Bu Ratna Dewi, Antapani"
+				},
+				{
+					"no": "Nota KJ-26-0218",
+					"car": "SUV diesel 2.4 · 2014",
+					"complaint": "AC berisik dan dingin hilang timbul",
+					"action": "Magnetic clutch aus diganti, kompresor tidak perlu diganti. Oli PAG dikuras.",
+					"quote": "Mereka tunjukkan kopling yang aus. Garansi enam bulan ditulis di kartu, bukan janji lisan.",
+					"who": "Pak Hendra Wijaya, Cimahi"
+				},
+				{
+					"no": "Nota KJ-26-0231",
+					"car": "MPV 1.5 · 2021 (R1234yf)",
+					"complaint": "Dingin lemah, tekanan low rendah",
+					"action": "Kebocoran di O-ring pipa ditemukan dengan UV. Vakum dan isi R1234yf 520 gram.",
+					"quote": "Freon jenis ini mahal, jadi saya minta ditimbang. Angkanya di nota sama dengan angka di timbangan.",
+					"who": "Bu Intan Lestari, Dago"
+				}
+			]
+		},
+		"faq": {
+			"label": "Tanya jawab",
+			"title": "Yang paling sering ditanyakan di meja kasir",
+			"items": [
+				{
+					"q": "Berapa lama service AC mobil?",
+					"a": "Cek tekanan sekitar 30 menit. Isi freon satu jam. Servis besar dengan flushing 3 sampai 4 jam. Kamu bisa menunggu di ruang tunggu atau kami kabari lewat WhatsApp."
+				},
+				{
+					"q": "Apakah dashboard harus dibongkar?",
+					"a": "Tidak selalu. Bau apek biasanya cukup dengan cuci evaporator semprot. Dashboard baru dibongkar kalau evaporator bocor atau tersumbat, dan kamu kami beri tahu dulu beserta biayanya."
+				},
+				{
+					"q": "Mobil saya memakai R1234yf, bisa dikerjakan?",
+					"a": "Bisa. Stasiun freon punya mesin dan timbangan khusus R1234yf. Mobil tahun 2018 ke atas sering memakainya, labelnya ada di bawah kap."
+				},
+				{
+					"q": "Garansinya bagaimana?",
+					"a": "Pekerjaan kebocoran bergaransi 30 hari dan kompresor 6 bulan, tercetak di kartu garansi bernomor. Kalau AC bermasalah lagi, bawa kartunya dan jasa pengecekan ulang gratis."
+				},
+				{
+					"q": "Boleh bawa part sendiri?",
+					"a": "Boleh. Jasa pasang tetap sesuai tarif, tetapi garansi part mengikuti toko asalnya. Kami tidak bisa menjamin part yang tidak kami beli."
+				},
+				{
+					"q": "Perlu booking dulu?",
+					"a": "Tidak wajib. Booking memastikan satu bay kosong untukmu, terutama hari Sabtu dan akhir bulan saat antrean paling panjang."
+				}
+			]
+		},
+		"visit": {
+			"label": "Lokasi dan jam buka",
+			"title": "Gerbang hijau di Jl. Soekarno‑Hatta, sebelah toko ban",
+			"mapAlt": "Peta sederhana: bengkel di sisi selatan Jl. Soekarno-Hatta dekat perempatan",
+			"mapCaption": "Sketsa tidak berskala · parkir cukup untuk enam mobil",
+			"map": {
+				"road": "JL. SOEKARNO-HATTA",
+				"cross": "JL. KEBON KOPI",
+				"park": "PARKIR",
+				"shop": "TOKO BAN",
+				"school": "SEKOLAH",
+				"north": "U"
+			},
+			"addrTitle": "Alamat",
+			"addr": "Jl. Soekarno-Hatta No. 218, Kota Bandung, Jawa Barat 40222",
+			"hoursTitle": "Jam buka",
+			"hours": [
+				{
+					"d": "Senin sampai Jumat",
+					"h": "08.00 sampai 17.00"
+				},
+				{
+					"d": "Sabtu",
+					"h": "08.00 sampai 17.00"
+				},
+				{
+					"d": "Minggu",
+					"h": "09.00 sampai 14.00"
+				}
+			],
+			"hoursNote": "Hari Minggu hanya cek tekanan dan isi freon. Tutup pada tanggal merah."
+		},
+		"footer": {
+			"about": "Bengkel khusus AC mobil di Bandung sejak 2009. Empat bay, tujuh teknisi, satu nota yang bisa dibaca.",
+			"social": "Instagram @kawungjaya.ac",
+			"hours": "Senin sampai Sabtu 08.00 sampai 17.00. Minggu 09.00 sampai 14.00.",
+			"staff": "Staf",
+			"credit": "Template oleh SumberDev"
+		},
+		"book": {
+			"platePh": "D 1234 ABC",
+			"carPh": "Sedan 2016",
+			"title": "Booking jadwal",
+			"desc": "Isi data singkat, kami konfirmasi lewat WhatsApp dalam satu jam kerja. Ini demo, data tidak dikirim ke mana pun.",
+			"name": "Nama",
+			"phone": "Nomor HP",
+			"plate": "Nomor polisi",
+			"car": "Jenis dan tahun mobil",
+			"issueLabel": "Keluhan",
+			"issue": {
+				"warm": "AC kurang dingin",
+				"macet": "Hangat saat macet",
+				"noisy": "Berisik atau bergetar",
+				"smell": "Bau apek",
+				"other": "Lainnya atau belum tahu"
+			},
+			"date": "Tanggal",
+			"time": "Jam datang",
+			"submit": "Kirim booking",
+			"done": "Booking diterima. Kami hubungi lewat WhatsApp (demo)."
+		}
+	}
+}

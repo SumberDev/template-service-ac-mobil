@@ -1,0 +1,943 @@
+{
+	"meta": {
+		"description": "Kawung Jaya, a car AC service workshop in Bandung: written prices, itemised receipts, numbered warranty."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Show or hide the side menu",
+		"closeMenu": "Close menu",
+		"openMenu": "Open menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"toast": {
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"min": "At least {min}.",
+		"email": "That email does not look right.",
+		"minPassword": "Password needs at least {min} characters.",
+		"name": "Enter a name with at least 3 letters.",
+		"phone": "Mobile number must start with 08 and have 10 to 13 digits.",
+		"plate": "Plate number looks wrong, for example D 1234 ABC.",
+		"car": "Enter the car model."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "No matching records.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"navbar": {
+		"logout": "Log out"
+	},
+	"error": {
+		"title": "Something went wrong",
+		"notFound": "Page not found",
+		"description": "The page you are looking for does not exist or has moved.",
+		"home": "Back to the website"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "Deleted records cannot be recovered."
+	},
+	"common": {
+		"none": "None yet"
+	},
+	"auth": {
+		"serial": "Serial no.",
+		"stamp": "STAFF",
+		"back": "Back to the website",
+		"demoNote": "Demo page: nothing is sent or stored.",
+		"kind": {
+			"login": "Staff control card",
+			"register": "New staff card form",
+			"forgot": "Access recovery slip"
+		},
+		"login": {
+			"title": "Sign in to the admin panel",
+			"hint": "For Kawung Jaya owners and staff",
+			"submit": "Sign in",
+			"remember": "Remember this device",
+			"forgot": "Forgot password?",
+			"noAccount": "No staff card yet?",
+			"register": "Register",
+			"success": "Welcome back (demo)."
+		},
+		"register": {
+			"title": "Register new staff",
+			"hint": "Fill in the details for the staff card",
+			"submit": "Create staff card",
+			"hasAccount": "Already have a card?",
+			"login": "Sign in",
+			"success": "Registration noted (demo)."
+		},
+		"forgot": {
+			"title": "Recover access",
+			"hint": "A reset link goes to the staff email",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"success": "Reset link sent (demo)."
+		}
+	},
+	"dnav": {
+		"modules": "Modules",
+		"site": "View website",
+		"status": "Today: 3 cars done, 11 still in the bays",
+		"role": "Owner",
+		"beranda": "Home",
+		"kendaraan": "Vehicles",
+		"workOrder": "Work orders",
+		"stok": "Parts stock",
+		"nota": "Receipts",
+		"garansi": "Warranty",
+		"dSen": "Mon",
+		"dSel": "Tue",
+		"dRab": "Wed",
+		"dKam": "Thu",
+		"dJum": "Fri",
+		"dSab": "Sat",
+		"dMin": "Sun",
+		"sub": {
+			"papan": "Queue board",
+			"tren": "Weekly trend",
+			"jam": "Busy hours",
+			"semua": "All",
+			"r134a": "R134a refrigerant",
+			"r1234yf": "R1234yf refrigerant",
+			"masuk": "Checked in",
+			"dikerjakan": "In progress",
+			"menunggu": "Waiting for parts",
+			"selesai": "Done",
+			"habis": "Out of stock",
+			"kadaluarsa": "Expired",
+			"menipis": "Low",
+			"aman": "Healthy",
+			"lunas": "Paid",
+			"dp": "Deposit",
+			"belum": "Unpaid",
+			"aktif": "Active",
+			"segera": "Expiring soon",
+			"klaim": "Has claim"
+		}
+	},
+	"freon": {
+		"r134a": "R134a",
+		"r1234yf": "R1234yf"
+	},
+	"part": {
+		"kompresor": "Compressor",
+		"kondensor": "Condenser",
+		"evaporator": "Evaporator",
+		"extra-valve": "Extra valve",
+		"clutch": "Magnetic clutch",
+		"oli": "PAG oil",
+		"dryer": "Dryer",
+		"filter": "Cabin filter"
+	},
+	"st": {
+		"wo": {
+			"masuk": "Checked in",
+			"dikerjakan": "In progress",
+			"menunggu": "Waiting for parts",
+			"selesai": "Done"
+		},
+		"stok": {
+			"habis": "Out",
+			"menipis": "Low",
+			"aman": "Healthy"
+		},
+		"nota": {
+			"lunas": "Paid",
+			"dp": "Deposit",
+			"belum": "Unpaid"
+		},
+		"garansi": {
+			"aktif": "Active",
+			"segera": "Expiring soon",
+			"habis": "Expired",
+			"klaim": "Has claim"
+		}
+	},
+	"kendaraan": {
+		"title": "Vehicle records",
+		"add": "Add vehicle",
+		"formNew": "New vehicle",
+		"formEdit": "Edit vehicle",
+		"col": {
+			"plate": "Plate",
+			"owner": "Owner",
+			"phone": "Mobile",
+			"type": "Car model",
+			"year": "Year",
+			"freon": "Refrigerant",
+			"comp": "Compressor",
+			"evap": "Evaporator",
+			"last": "Last service"
+		},
+		"comp": {
+			"orig": "Original",
+			"replaced": "Replaced before"
+		},
+		"evap": {
+			"orig": "Original",
+			"washed": "Washed before",
+			"replaced": "Replaced before"
+		},
+		"strip": {
+			"total": "Registered vehicles",
+			"newPerMonth": "New vehicles per month",
+			"freon": "Refrigerant type",
+			"comp": "Compressors replaced",
+			"compNote": "of all vehicles"
+		}
+	},
+	"wo": {
+		"title": "AC work orders",
+		"add": "New work order",
+		"formNew": "New work order",
+		"formEdit": "Edit work order",
+		"col": {
+			"id": "WO no.",
+			"plate": "Plate",
+			"car": "Car model",
+			"complaint": "Complaint",
+			"pressure": "Low / high (psi)",
+			"action": "Action",
+			"gram": "Refrigerant",
+			"tech": "Technician",
+			"bay": "Bay",
+			"status": "Status"
+		},
+		"form": {
+			"low": "Low-side pressure (psi)",
+			"high": "High-side pressure (psi)"
+		},
+		"complaint": {
+			"dingin": "Not cold enough",
+			"macet": "Warm in traffic",
+			"berisik": "Noisy",
+			"bau": "Musty smell",
+			"bocor": "Refrigerant leak"
+		},
+		"action": {
+			"cek": "Pressure check",
+			"isi": "Vacuum and refill",
+			"flushing": "Flushing",
+			"dryer": "Dryer replacement",
+			"evaporator": "Evaporator wash",
+			"kompresor": "Compressor replacement",
+			"kopling": "Clutch replacement",
+			"kebocoran": "Leak repair"
+		},
+		"strip": {
+			"status": "Status today",
+			"complaint": "Top complaints",
+			"top": "Most common: {c}",
+			"freon": "Refrigerant used"
+		}
+	},
+	"stok": {
+		"title": "AC parts stock",
+		"add": "Add part",
+		"formNew": "New part",
+		"formEdit": "Edit part",
+		"col": {
+			"id": "Code",
+			"cat": "Part",
+			"fit": "Fits",
+			"rack": "Rack",
+			"stock": "Stock",
+			"min": "Minimum",
+			"price": "Price",
+			"level": "Level"
+		},
+		"strip": {
+			"level": "Stock level",
+			"alert": "to check",
+			"cat": "Stock by part",
+			"units": "{n} units",
+			"value": "Inventory value",
+			"healthy": "Healthy stock"
+		}
+	},
+	"nota": {
+		"title": "Receipts and payments",
+		"add": "New receipt",
+		"formNew": "New receipt",
+		"formEdit": "Edit receipt",
+		"col": {
+			"id": "Receipt no.",
+			"customer": "Customer",
+			"plate": "Plate",
+			"jasa": "Labour",
+			"part": "Parts",
+			"discount": "Discount",
+			"method": "Paid by",
+			"total": "Total",
+			"status": "Status"
+		},
+		"method": {
+			"tunai": "Cash",
+			"transfer": "Transfer",
+			"qris": "QRIS"
+		},
+		"strip": {
+			"revenue": "Receipt value",
+			"method": "Payment method",
+			"due": "Outstanding",
+			"paidShare": "Paid receipts"
+		}
+	},
+	"garansi": {
+		"title": "Work warranty",
+		"add": "New warranty card",
+		"formNew": "New warranty card",
+		"formEdit": "Edit warranty card",
+		"col": {
+			"id": "Card no.",
+			"nota": "Receipt no.",
+			"plate": "Plate",
+			"customer": "Customer",
+			"type": "Type",
+			"end": "Valid until",
+			"check": "Claim check",
+			"status": "Status"
+		},
+		"type": {
+			"kompresor": "Compressor (6 months)",
+			"kebocoran": "Leak (30 days)"
+		},
+		"check": {
+			"none": "No claim yet",
+			"cocok": "Covered",
+			"bukan": "Not caused by our work",
+			"perlu": "Needs re-check"
+		},
+		"strip": {
+			"status": "Card status",
+			"soon": "Expiring soon",
+			"cards": "cards",
+			"days": "{n} days",
+			"claim": "Re-claims",
+			"claimNote": "of all cards"
+		}
+	},
+	"berandaPage": {
+		"title": "Queue board",
+		"inbound": "Check-ins per hour",
+		"vsLast": "vs yesterday",
+		"wait": "Waiting time",
+		"min": "min",
+		"target": "Done vs target",
+		"today": "today",
+		"targetNote": "{n} more to reach target",
+		"value": "Transaction value",
+		"board": "Bay queue board",
+		"emptyCol": "Empty",
+		"moved": "Moved to {s}.",
+		"revenue": "Revenue per day",
+		"labour": "Labour",
+		"parts": "Parts",
+		"mix": "Job mix",
+		"jobs": "jobs",
+		"busy": "Busy hours",
+		"cars": "cars",
+		"techs": "Cars per technician",
+		"funnel": "Booking to payment",
+		"fBook": "Booked",
+		"fCame": "Arrived",
+		"fWork": "Serviced",
+		"fPaid": "Paid",
+		"week": "This week vs last",
+		"thisWeek": "This week",
+		"lastWeek": "Last week",
+		"low": "Low-side pressure",
+		"high": "High-side pressure",
+		"elapsed": "Time in bay",
+		"moveTo": "Move to"
+	},
+	"brand": {
+		"name": "Kawung Jaya",
+		"tag": "Car AC service"
+	},
+	"nav": {
+		"tur": "Tour",
+		"paket": "Packages",
+		"tarif": "Prices",
+		"teknisi": "Technicians",
+		"lokasi": "Find us",
+		"tanya": "FAQ",
+		"staff": "Staff login",
+		"book": "Book a slot",
+		"bookShort": "Book"
+	},
+	"landing": {
+		"meta": {
+			"title": "Kawung Jaya: Car AC Service in Bandung, Clear Prices and Booking",
+			"desc": "Car air conditioning workshop on Jl. Soekarno-Hatta, Bandung. Refrigerant refill, flushing, compressor replacement and evaporator cleaning with written prices and itemised receipts. Open Monday to Saturday."
+		},
+		"hero": {
+			"label": "Car AC workshop · Soekarno-Hatta, Bandung · since 2009",
+			"title": "Kawung Jaya: car AC service in Bandung, done in a bay you are welcome to watch.",
+			"lead": "Warm air in traffic, a noisy compressor, a musty smell? We read low and high pressure in front of you, weigh the refrigerant in grams, and itemise every part on the receipt.",
+			"book": "Book a slot",
+			"tarif": "See prices",
+			"note": "AC check from Rp 75.000 · Monday to Saturday 08.00-17.00",
+			"more": "See it on the tour"
+		},
+		"diorama": {
+			"dimW": "12.000 mm",
+			"dimD": "8.000 mm",
+			"title": "Workshop plan · sheet 1/1",
+			"hint": "Hover the letters A to F",
+			"alt": "Isometric diorama of the Kawung Jaya workshop with six work stations"
+		},
+		"station": {
+			"tunggu": {
+				"name": "Waiting area",
+				"desc": "The sofa faces the bay through a glass partition, so you can watch the manifold needles yourself.",
+				"long": "A glass partition separates the waiting area from the bay. Sit down, have some warm tea, and watch the low and high needles move. Power sockets and Wi-Fi are free, and kids are welcome.",
+				"alt": "Illustration of the waiting area: a sofa, a small table and a glass window facing the bay",
+				"items": [
+					{
+						"n": "Warm tea and bottled water",
+						"p": "Free"
+					},
+					{
+						"n": "Wi-Fi and sockets",
+						"p": "Free"
+					},
+					{
+						"n": "Pick-up and drop-off within 5 km",
+						"p": "Rp 25.000"
+					}
+				]
+			},
+			"bay": {
+				"name": "Inspection bay",
+				"desc": "One car per bay. Hood open, pressures logged, leaks hunted with UV dye.",
+				"long": "Four bays, one car in each. The hood goes up, the condenser fan is checked, low and high pressure go on the job sheet, and leaks are traced with UV dye and a sniffer before any part is touched.",
+				"alt": "Illustration of a car with its hood open beside a manifold stand with two pressure hoses",
+				"items": [
+					{
+						"n": "Pressure and vent temperature check",
+						"p": "Rp 75.000"
+					},
+					{
+						"n": "UV leak search",
+						"p": "Rp 150.000"
+					},
+					{
+						"n": "Compressor fitting labour",
+						"p": "Rp 350.000"
+					}
+				]
+			},
+			"kabin": {
+				"name": "Cabin and vents",
+				"desc": "Vent temperature is measured at three outlets, and the cabin filter is shown before it is replaced.",
+				"long": "A thermometer goes into three vents to compare left, centre and right. The cabin filter is shown to you first, musty smells are treated with an evaporator wash, and the dashboard only comes apart when it truly has to.",
+				"alt": "Two AC vents on a car dashboard with a control lever in the middle",
+				"items": [
+					{
+						"n": "Cabin filter replacement labour",
+						"p": "Rp 35.000"
+					},
+					{
+						"n": "Evaporator wash, no teardown",
+						"p": "Rp 185.000"
+					},
+					{
+						"n": "Evaporator wash with dashboard removal",
+						"p": "Rp 750.000"
+					}
+				]
+			},
+			"freon": {
+				"name": "Refrigerant and vacuum station",
+				"desc": "Refrigerant is weighed in grams, and the system is vacuumed for 30 minutes before filling.",
+				"long": "R134a and R1234yf are weighed on a digital scale instead of guessed from a needle. The system is vacuumed for 30 minutes so moisture leaves, and dirty oil is flushed out before a new dryer goes in.",
+				"alt": "A masked technician holding a red manifold gauge with a yellow hose beside an outdoor unit",
+				"items": [
+					{
+						"n": "Vacuum and R134a fill up to 500 grams",
+						"p": "Rp 225.000"
+					},
+					{
+						"n": "R1234yf fill per 100 grams",
+						"p": "Rp 145.000"
+					},
+					{
+						"n": "Flushing and dryer replacement (labour)",
+						"p": "Rp 275.000"
+					}
+				]
+			},
+			"rak": {
+				"name": "Parts rack",
+				"desc": "Compressors, condensers, evaporators, extra valves and magnetic clutches for the common models.",
+				"long": "This rack holds compressors, condensers, evaporators, extra valves, magnetic clutches and PAG oil for the models we see most. Parts are fitted in front of you and the old ones are yours to keep.",
+				"alt": "Illustration of a parts rack holding compressors, a condenser, dryers and refrigerant cans",
+				"items": [
+					{
+						"n": "Magnetic clutch (part)",
+						"p": "Rp 650.000"
+					},
+					{
+						"n": "PAG compressor oil per 100 ml",
+						"p": "Rp 45.000"
+					},
+					{
+						"n": "Extra valve (part)",
+						"p": "Rp 120.000"
+					}
+				]
+			},
+			"kasir": {
+				"name": "Cashier and warranty",
+				"desc": "The receipt lists labour and parts line by line, and every major job gets a warranty card.",
+				"long": "The receipt lists labour and parts line by line, with the weight of refrigerant added. Compressor and leak jobs get a numbered warranty card. Pay by cash, transfer or QRIS, and deposits are accepted for ordered parts.",
+				"alt": "Sample service receipt with a paid stamp",
+				"items": [
+					{
+						"n": "Leak warranty",
+						"p": "30 days"
+					},
+					{
+						"n": "Compressor warranty",
+						"p": "6 months"
+					},
+					{
+						"n": "Re-claim",
+						"p": "Labour free"
+					}
+				]
+			}
+		},
+		"tur": {
+			"label": "Workshop tour",
+			"title": "Six stations, one car, nothing hidden",
+			"lead": "Follow the letters on the plan above. Each station has its own picture and price list, so you know where your money goes.",
+			"station": "Station",
+			"gaugeL": "Low 28 psi",
+			"gaugeH": "High 210 psi",
+			"gaugeAlt": "Two pressure gauges: low side and high side"
+		},
+		"nota": {
+			"serial": "No. KJ-26-0187 · D 1842 KAB",
+			"sum": "Rp 413.000",
+			"head": "Service receipt",
+			"cek": "Pressure check",
+			"vakum": "Vacuum and R134a fill 450 g",
+			"dryer": "New dryer (part)",
+			"oring": "Pipe O-ring",
+			"total": "Total",
+			"warranty": "Leak warranty 30 days, until 22 Jan 2027",
+			"paid": "Paid"
+		},
+		"block": {
+			"aria": "Drawing sheet details",
+			"place": {
+				"k": "Location",
+				"v": "Jl. Soekarno-Hatta No. 218, Bandung"
+			},
+			"open": {
+				"k": "Open",
+				"v": "Monday to Saturday 08.00-17.00"
+			},
+			"phone": {
+				"k": "Phone",
+				"v": "0812-5550-0147"
+			},
+			"since": {
+				"k": "Founded",
+				"v": "Since 2009, four bays"
+			},
+			"sheet": {
+				"k": "Sheet",
+				"v": "Plan 1:50, stations A to F"
+			}
+		},
+		"paket": {
+			"label": "Service packages",
+			"title": "Pick a package, spin until one fits",
+			"lead": "Drag, swipe or press the arrows. Prices include labour. Any part that needs replacing is confirmed with you before it is fitted.",
+			"carousel": "Package carousel",
+			"prev": "Previous package",
+			"next": "Next package",
+			"pos": "Package {i} of {n}",
+			"book": "Book this package",
+			"alt": "Image for package {n}",
+			"items": [
+				{
+					"n": "Check and pressure",
+					"d": "Low and high pressure, vent temperature and condenser fan, no teardown.",
+					"p": "Rp 75.000",
+					"c": "30 minutes"
+				},
+				{
+					"n": "R134a refill",
+					"d": "A 30-minute vacuum, then the gram amount printed on the hood label.",
+					"p": "Rp 225.000",
+					"c": "1 hour"
+				},
+				{
+					"n": "Full AC service",
+					"d": "Flushing, new dryer, vacuum, PAG oil and refrigerant.",
+					"p": "Rp 650.000",
+					"c": "3-4 hours"
+				},
+				{
+					"n": "Evaporator wash",
+					"d": "For musty AC, sprayed in without removing the dashboard.",
+					"p": "Rp 185.000",
+					"c": "1.5 hours"
+				},
+				{
+					"n": "Clutch and electrics",
+					"d": "Magnetic clutch, relay and pressure sensor checks.",
+					"p": "Rp 120.000",
+					"c": "1 hour"
+				},
+				{
+					"n": "Compressor replacement",
+					"d": "New compressor, dryer, oil, vacuum and refrigerant in one go.",
+					"p": "Rp 2.350.000",
+					"c": "Half a day"
+				}
+			]
+		},
+		"tarif": {
+			"label": "Price sheet",
+			"title": "Written prices, not \"it depends\"",
+			"lead": "Labour and refrigerant below apply to every model. Part prices differ by car group and are confirmed before fitting.",
+			"jasaTitle": "Labour",
+			"jasa": [
+				{
+					"n": "Pressure and vent temperature check",
+					"p": "Rp 75.000"
+				},
+				{
+					"n": "UV leak search",
+					"p": "Rp 150.000"
+				},
+				{
+					"n": "Cabin filter replacement labour",
+					"p": "Rp 35.000"
+				},
+				{
+					"n": "Evaporator wash, no teardown",
+					"p": "Rp 185.000"
+				},
+				{
+					"n": "Circulation flushing",
+					"p": "Rp 175.000"
+				},
+				{
+					"n": "Dryer replacement labour",
+					"p": "Rp 100.000"
+				},
+				{
+					"n": "Condenser fitting labour",
+					"p": "Rp 300.000"
+				},
+				{
+					"n": "Compressor fitting labour",
+					"p": "Rp 350.000"
+				}
+			],
+			"freonTitle": "Refrigerant and oil",
+			"freon": [
+				{
+					"n": "30-minute system vacuum",
+					"p": "Rp 75.000"
+				},
+				{
+					"n": "R134a per 100 grams",
+					"p": "Rp 30.000"
+				},
+				{
+					"n": "R1234yf per 100 grams",
+					"p": "Rp 145.000"
+				},
+				{
+					"n": "PAG compressor oil per 100 ml",
+					"p": "Rp 45.000"
+				},
+				{
+					"n": "UV dye per use",
+					"p": "Rp 25.000"
+				}
+			],
+			"freonNote": "The weight of refrigerant added is always printed on the receipt and must match the label under the hood.",
+			"partsTitle": "New part prices",
+			"partsNote": "Parts only, fitting labour not included.",
+			"colPart": "Part",
+			"groups": [
+				{
+					"g": "Small cars",
+					"ex": "Hatchbacks and city cars"
+				},
+				{
+					"g": "MPV",
+					"ex": "7 seats"
+				},
+				{
+					"g": "SUV and diesel",
+					"ex": "2.0 to 2.8 litre"
+				}
+			],
+			"parts": [
+				{
+					"n": "Compressor",
+					"v": [
+						"Rp 2.350.000",
+						"Rp 2.650.000",
+						"Rp 3.450.000"
+					]
+				},
+				{
+					"n": "Condenser",
+					"v": [
+						"Rp 780.000",
+						"Rp 920.000",
+						"Rp 1.350.000"
+					]
+				},
+				{
+					"n": "Evaporator",
+					"v": [
+						"Rp 850.000",
+						"Rp 1.050.000",
+						"Rp 1.600.000"
+					]
+				},
+				{
+					"n": "Magnetic clutch",
+					"v": [
+						"Rp 650.000",
+						"Rp 720.000",
+						"Rp 980.000"
+					]
+				},
+				{
+					"n": "Extra valve",
+					"v": [
+						"Rp 120.000",
+						"Rp 135.000",
+						"Rp 160.000"
+					]
+				},
+				{
+					"n": "Dryer",
+					"v": [
+						"Rp 95.000",
+						"Rp 110.000",
+						"Rp 140.000"
+					]
+				}
+			]
+		},
+		"crew": {
+			"label": "Technicians",
+			"title": "The four people holding the manifold in the bay",
+			"lead": "Every car has one person in charge from drop-off to receipt, so you always know who to ask.",
+			"items": [
+				{
+					"code": "T-01",
+					"ini": "SU",
+					"name": "Pak Sunarto",
+					"role": "Head technician",
+					"note": "28 years in car AC. Usually the one who decides whether a compressor really needs replacing."
+				},
+				{
+					"code": "T-02",
+					"ini": "YO",
+					"name": "Mas Yoga",
+					"role": "Electrics and clutch",
+					"note": "Relays, sensors and magnetic clutches. Often says \"not necessarily the compressor\", and is usually right."
+				},
+				{
+					"code": "T-03",
+					"ini": "RA",
+					"name": "Teh Rani",
+					"role": "Cabin and evaporator",
+					"note": "Handles musty smells and cabin filters. Carries a small camera to show you your own evaporator."
+				},
+				{
+					"code": "T-04",
+					"ini": "AS",
+					"name": "Kang Asep",
+					"role": "Refrigerant and vacuum",
+					"note": "Keeper of the refrigerant scale. The number on the receipt always matches the number on the scale."
+				}
+			]
+		},
+		"log": {
+			"label": "Bay logbook",
+			"title": "Complaint in, action logged, customer writes the verdict",
+			"lead": "Four entries from last month's bay logbook, with the comments customers wrote on their receipts.",
+			"colCar": "Car and complaint",
+			"colDone": "What we did",
+			"colSaid": "What the customer said",
+			"items": [
+				{
+					"no": "Receipt KJ-26-0187",
+					"car": "MPV 1.3 · 2016",
+					"complaint": "Warm in traffic, cold when moving",
+					"action": "Dead condenser fan replaced. Refrigerant corrected from 410 to 450 grams.",
+					"quote": "Three workshops said compressor. Here it turned out to be the condenser fan, proven in front of me. Saved over two million.",
+					"who": "Pak Rudi Hartono, Buah Batu"
+				},
+				{
+					"no": "Receipt KJ-26-0203",
+					"car": "Hatchback 1.2 · 2019",
+					"complaint": "Musty smell every time the AC starts",
+					"action": "Evaporator spray-washed and cabin filter replaced. Smell gone before the job finished.",
+					"quote": "The receipt even lists the filter price. I had no idea a cabin filter could get that dirty, they showed me the photo.",
+					"who": "Bu Ratna Dewi, Antapani"
+				},
+				{
+					"no": "Receipt KJ-26-0218",
+					"car": "Diesel SUV 2.4 · 2014",
+					"complaint": "Noisy AC, cooling comes and goes",
+					"action": "Worn magnetic clutch replaced, compressor kept. PAG oil drained and refilled.",
+					"quote": "They showed me the worn clutch. The six-month warranty is written on the card, not a verbal promise.",
+					"who": "Pak Hendra Wijaya, Cimahi"
+				},
+				{
+					"no": "Receipt KJ-26-0231",
+					"car": "MPV 1.5 · 2021 (R1234yf)",
+					"complaint": "Weak cooling, low-side pressure too low",
+					"action": "Pipe O-ring leak found with UV dye. Vacuumed and filled 520 grams of R1234yf.",
+					"quote": "That refrigerant is expensive, so I asked them to weigh it. The receipt matches the scale.",
+					"who": "Bu Intan Lestari, Dago"
+				}
+			]
+		},
+		"faq": {
+			"label": "FAQ",
+			"title": "What people ask most at the cashier desk",
+			"items": [
+				{
+					"q": "How long does a car AC service take?",
+					"a": "A pressure check takes about 30 minutes, a refill one hour, and a full service with flushing 3 to 4 hours. Wait in the lounge or we message you on WhatsApp."
+				},
+				{
+					"q": "Does the dashboard have to come apart?",
+					"a": "Not always. A musty smell usually only needs a sprayed evaporator wash. The dashboard comes out only if the evaporator leaks or clogs, and we tell you the cost first."
+				},
+				{
+					"q": "My car uses R1234yf. Can you do it?",
+					"a": "Yes. The refrigerant station has a dedicated R1234yf machine and scale. Cars from 2018 onward often use it, and the label is under the hood."
+				},
+				{
+					"q": "How does the warranty work?",
+					"a": "Leak repairs carry 30 days and compressors 6 months, printed on a numbered warranty card. If the AC acts up again, bring the card and the re-check labour is free."
+				},
+				{
+					"q": "Can I bring my own parts?",
+					"a": "Yes. Fitting labour stays at the listed rate, but the part warranty follows the shop you bought it from. We cannot vouch for parts we did not buy."
+				},
+				{
+					"q": "Do I need to book first?",
+					"a": "No. Booking just guarantees a free bay, especially on Saturdays and at month end when the queue is longest."
+				}
+			]
+		},
+		"visit": {
+			"label": "Find us and opening hours",
+			"title": "Green gate on Jl. Soekarno‑Hatta, next to the tyre shop",
+			"mapAlt": "Simple map: the workshop on the south side of Jl. Soekarno-Hatta near the junction",
+			"mapCaption": "Sketch, not to scale · parking for six cars",
+			"map": {
+				"road": "JL. SOEKARNO-HATTA",
+				"cross": "JL. KEBON KOPI",
+				"park": "PARKING",
+				"shop": "TYRE SHOP",
+				"school": "SCHOOL",
+				"north": "N"
+			},
+			"addrTitle": "Address",
+			"addr": "Jl. Soekarno-Hatta No. 218, Bandung, West Java 40222",
+			"hoursTitle": "Opening hours",
+			"hours": [
+				{
+					"d": "Monday to Friday",
+					"h": "08.00 to 17.00"
+				},
+				{
+					"d": "Saturday",
+					"h": "08.00 to 17.00"
+				},
+				{
+					"d": "Sunday",
+					"h": "09.00 to 14.00"
+				}
+			],
+			"hoursNote": "On Sundays we only do pressure checks and refrigerant refills. Closed on public holidays."
+		},
+		"footer": {
+			"about": "A car-AC-only workshop in Bandung since 2009. Four bays, seven technicians, one receipt you can actually read.",
+			"social": "Instagram @kawungjaya.ac",
+			"hours": "Monday to Saturday 08.00 to 17.00. Sunday 09.00 to 14.00.",
+			"staff": "Staff",
+			"credit": "Template by SumberDev"
+		},
+		"book": {
+			"platePh": "D 1234 ABC",
+			"carPh": "Sedan 2016",
+			"title": "Book a slot",
+			"desc": "Fill in a few details and we confirm on WhatsApp within one working hour. This is a demo, nothing is sent anywhere.",
+			"name": "Name",
+			"phone": "Mobile number",
+			"plate": "Plate number",
+			"car": "Car model and year",
+			"issueLabel": "Complaint",
+			"issue": {
+				"warm": "Not cold enough",
+				"macet": "Warm in traffic",
+				"noisy": "Noisy or vibrating",
+				"smell": "Musty smell",
+				"other": "Other or not sure"
+			},
+			"date": "Date",
+			"time": "Arrival time",
+			"submit": "Send booking",
+			"done": "Booking received. We will contact you on WhatsApp (demo)."
+		}
+	}
+}
